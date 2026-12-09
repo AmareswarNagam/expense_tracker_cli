@@ -7,3 +7,10 @@ requires-python = ">=3.12"
 dependencies = [
     "typer>=0.29.3",
 ]
+
+[project.scripts]
+expense-tracker = "expense_tracker_cli.main:app"
+
+[build-system]
+requires = ["uv_build>=0.8.14,<0.9.0"]
+build-backend = "uv_build"

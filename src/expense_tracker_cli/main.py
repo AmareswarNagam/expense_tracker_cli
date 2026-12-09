@@ -33,7 +33,7 @@ def get_csv_path():
 def get_current_max_id(increment: bool = True) -> int:
     """Increment and persist a monotonic ID counter in meta.json"""
 
-     # app_dir = Path(typer.get_app_dir(APP_NAME))
+    # app_dir = Path(typer.get_app_dir(APP_NAME))
     app_dir = Path('./')
     app_dir.mkdir(parents=True, exist_ok=True)
     meta_path: Path = app_dir / "meta.json"
@@ -164,5 +164,5 @@ def update(
     print(f"Expense with {id} not found")
     raise typer.Exit(code=1)
 
-if __name__ == "__main__":
-    app()
+# if __name__ == "__main__":
+#     app()

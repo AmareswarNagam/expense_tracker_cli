@@ -105,3 +105,7 @@ Example `expenses.csv`:
 | 3 | 2026-12-09 | Transport | 15 |
 
 The data is stored locally and does not require an external database.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

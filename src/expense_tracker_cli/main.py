@@ -16,8 +16,8 @@ app = typer.Typer(help="Expense Tracker CLI", no_args_is_help=True)
 def get_csv_path():
     """Ensure the app directory and CSV file exist, then return the file path."""
 
-    # app_dir = Path(typer.get_app_dir(APP_NAME))
-    app_dir = Path('./')
+    # app_dir = Path(typer.get_app_dir(APP_NAME)) 
+    app_dir = Path('./') # csv file is created in teh same folder as the project
 
     app_dir.mkdir(parents=True, exist_ok=True)
 
@@ -34,7 +34,7 @@ def get_current_max_id(increment: bool = True) -> int:
     """Increment and persist a monotonic ID counter in meta.json"""
 
     # app_dir = Path(typer.get_app_dir(APP_NAME))
-    app_dir = Path('./')
+    app_dir = Path('./') # json file is created in teh same folder as the project
     app_dir.mkdir(parents=True, exist_ok=True)
     meta_path: Path = app_dir / "meta.json"
 

@@ -28,7 +28,7 @@ All expenses are stored locally in a CSV file (`expenses.csv`), making the data 
 
 ```bash
 git clone https://github.com/AmareswarNagam/expense_tracker_cli
-cd expense-tracker-cli
+cd expense_tracker_cli
 ```
 
 ### 2. Install dependencies
